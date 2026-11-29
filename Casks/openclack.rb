@@ -4,7 +4,7 @@ cask "openclack" do
 
   url "https://github.com/9Ashwin/OpenClack/releases/download/v#{version}/OpenClack-macOS-Universal.dmg"
   name "OpenClack"
-  desc "Lightweight native macOS & Windows keyboard & mouse synced desktop companion"
+  desc "Lightweight native keyboard and mouse synced desktop companion"
   homepage "https://github.com/9Ashwin/OpenClack"
 
   livecheck do
