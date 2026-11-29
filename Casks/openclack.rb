@@ -1,6 +1,6 @@
 cask "openclack" do
-  version "0.2.2"
-  sha256 "36e58e007613f6057b495f18b63ae688b08f98bbf69c00f4c3009bc9bccfab32"
+  version "0.2.3"
+  sha256 "67a942120fb91e232cf07c984e9056947b9ff205b2a2c08bf121589c46f399ca"
 
   url "https://github.com/9Ashwin/OpenClack/releases/download/v#{version}/OpenClack-macOS-Universal.dmg"
   name "OpenClack"
